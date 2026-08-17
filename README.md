@@ -6,7 +6,7 @@
 
 Abrit Content Platform helps teams move from an initial content brief to coordinated, publish-ready output. It brings content planning, AI-assisted drafting, media generation, workspace collaboration, and multi-channel publishing into a single product workflow.
 
-**Current showcase release:** `v2.4.0`
+**Current showcase release:** `v2.4.1`
 
 This repository is a public portfolio showcase—not the product source code. The production implementation, infrastructure, client data, operational configuration, credentials, and deployment details are intentionally private.
 
@@ -36,6 +36,8 @@ The latest private product release expands the planning workflow before content 
 - Desktop calendar and mobile agenda experiences with production-readiness warnings
 
 The workflow keeps AI assistance explicit and reviewable: ideas can be explored and scheduled without automatically generating content or creating publishing jobs.
+
+`v2.4.1` is the corresponding production-packaging patch release; it does not change the product scope described above.
 
 ## Product workflow
 
